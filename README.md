@@ -10,8 +10,8 @@ I am a passionate Web Application Development (DAW) student focused on building 
 
 *   🎓 **Education:** Currently pursuing a comprehensive vocational degree in **Web Application Development (DAW)**, mastering both frontend and backend technologies.
 *   💻 **Adaptability & Productivity:** Powering my entire mobile desktop setup and coding workflow via **Samsung DeX (S21 Ultra)**, showcasing a highly resourceful and adaptable approach to tech infrastructure.
-*   🎵 **Creative Core:** Music producer specializing in **Riddim**, using my technical ear and Audio-Technica ATH-M40x setup to design intricate soundscapes.
-*   🍳 **Beyond Tech:** Outside of coding, I enjoy experimenting with baking (cheesecakes, traditional msemen) and diving into gaming scene modding.
+*   🎵 **Creative Core:** Music producer specializing in **Riddim**, using my technical ear setup to design intricate soundscapes.
+*   🍳 **Beyond Tech:** Outside of coding, I enjoy experimenting with baking (pancakes, cheesecakes...) and diving into gaming scene modding.
 
 ---
 
@@ -23,7 +23,7 @@ I am a passionate Web Application Development (DAW) student focused on building 
 *   **IDEs & Tools:** VS Code, Acode, Git & GitHub
 
 ### Workflow & Infrastructure
-*   **Desktop Environment:** Samsung DeX Mobile Workstation
+*   **Desktop Environment:** Samsung DeX Mobile Workstation, Windows desktop for heavy projects
 *   **Operating Systems:** Android-based Desktop, Linux/Unix environments
 
 ---
@@ -51,7 +51,6 @@ A comprehensive web development project focused on service management and optimi
 
 I am always open to discussing web development, tech innovations, junior developer roles, or internship opportunities. 
 
-*   💼 **LinkedIn:** [Your LinkedIn Profile Link Here]
-*   📧 **Email:** [Your Professional Email Here]
+*   💼 **LinkedIn:** https://www.linkedin.com/in/minu-massengo-152835294/
 
 _"Clean code, structured rhythms, and continuous learning."_

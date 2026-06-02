@@ -41,9 +41,14 @@ A comprehensive web development project focused on service management and optimi
 ## 📊 GitHub Metrics
 
 
-![Minu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=retcon010&show_icons=true&theme=radial&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=retcon010&layout=compact&theme=radial&hide_border=true)
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=retcon010&theme=radial&hide_border=true" alt="Minu's GitHub Streak" />
+</p>
 
+<p align="left">
+  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=retcon010&show_icons=true&theme=radial&hide_border=true" alt="Minu's GitHub Stats" />
+  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=retcon010&layout=compact&theme=radial&hide_border=true" alt="Top Languages" />
+</p>
 ---
 
 ## 📫 Let's Connect!

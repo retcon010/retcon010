@@ -40,10 +40,9 @@ A comprehensive web development project focused on service management and optimi
 
 ## 📊 GitHub Metrics
 
-*(Note: Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username to activate these dynamic cards)*
 
-![Minu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radial&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radial&hide_border=true)
+![Minu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=retcon010&show_icons=true&theme=radial&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=retcon010&layout=compact&theme=radial&hide_border=true)
 
 ---
 
